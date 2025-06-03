@@ -19,7 +19,8 @@ class For_Pizza {
         jun = sc.nextFloat();
         tot = jan + feb + mar + apr + may + jun;
         System.out.println("Total number of pizzas sold in 6 months: " + tot);
-        System.out.println("Average number of pizzas sold per month: " + tot / 6); 
+        System.out.println("Average number of pizzas sold per month: " + tot / 6);
+        // this is a comment
 
     }
 
